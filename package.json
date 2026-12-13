@@ -1,0 +1,16 @@
+{
+  "name": "ai-faq-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Powered FAQ Chatbot website with React, Tailwind CSS, and Express.js",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c cyan,blue \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server test && npm --prefix client test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
